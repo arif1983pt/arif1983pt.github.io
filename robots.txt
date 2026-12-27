@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://arif1983pt.github.io/sitemap.xml
