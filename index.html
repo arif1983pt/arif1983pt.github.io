@@ -22,9 +22,9 @@ body { background: var(--ivory); color: var(--ink); font-family: Georgia, "Playf
 h2 { font-size: 27px; font-weight: 600; color: var(--green); text-align: center; margin-bottom: 8px; }
 .rule { width: 72px; height: 1px; background: var(--gold); margin: 0 auto 22px; position: relative; }
 .rule::after { content: "◆"; position: absolute; top: -10px; left: 50%; transform: translateX(-50%); font-size: 9px; color: var(--gold); background: #fffdf8; padding: 0 6px; }
-.card p { font-size: 17px; color: #403d34; margin-bottom: 14px; }
-.card p:last-child { margin-bottom: 0; }
-.section-rule { margin-bottom: 26px; }
+.card p { font-size: 17px; color: #403d34; }
+.intro { text-align: center; color: var(--muted); font-style: italic; margin-bottom: 24px; }
+.section-rule { margin-bottom: 18px; }
 .section-rule::after { background: var(--ivory); }
 .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; margin-bottom: 42px; }
 .link-card { display: block; text-decoration: none; background: #fffdf8; border: 1px solid var(--gold-light); padding: 28px 24px; text-align: center; color: var(--ink); transition: transform .25s ease, box-shadow .25s ease, border-color .25s ease; }
@@ -34,7 +34,8 @@ h2 { font-size: 27px; font-weight: 600; color: var(--green); text-align: center;
 .link-card p { color: var(--muted); font-size: 15px; }
 .link-card .more { display: inline-block; margin-top: 16px; font-size: 14px; letter-spacing: 2px; color: var(--gold); }
 .wix { text-align: center; }
-.btn { display: inline-block; margin-top: 8px; padding: 13px 34px; background: var(--green); color: #f7efdd; text-decoration: none; letter-spacing: 2px; font-size: 15px; border: 1px solid var(--gold); transition: background .25s ease, color .25s ease; }
+.wix .domain { color: var(--muted); font-size: 14px; margin-top: 14px; }
+.btn { display: inline-block; margin-top: 18px; padding: 13px 34px; background: var(--green); color: #f7efdd; text-decoration: none; letter-spacing: 1px; font-size: 16px; border: 1px solid var(--gold); transition: background .25s ease, color .25s ease; }
 .btn:hover { background: var(--green-soft); color: #ffffff; }
 footer { text-align: center; padding: 34px 20px 44px; color: var(--muted); font-size: 14px; font-style: italic; }
 footer .rule { margin-bottom: 20px; }
@@ -58,37 +59,39 @@ footer .rule::after { background: var(--ivory); }
 </header>
 <main class="wrap">
 <section class="card">
-<h2>আমার কথা</h2>
+<h2>আমার সম্পর্কে</h2>
 <div class="rule"></div>
-<p>আমি আরিফুর রহমান। আমার গ্রাম তালশহর, আর এখন থাকি পর্তুগালে। প্রবাসের জীবন, গ্রামের স্মৃতি আর ছোট ছোট মুহূর্ত — এগুলোই আমার গল্প।</p>
-<p>এই পেজে আমার ভিডিও আর লেখার লিংক পাবেন। ভালো লাগলে সঙ্গে থাকুন।</p>
+<p>আসসালামু আলাইকুম! আমি আরিফুর রহমান। আমার গ্রাম তালশহর, এখন থাকি পর্তুগালে। প্রবাসের জীবন, গ্রামের স্মৃতি আর ছোট ছোট গল্প ভিডিওতে তুলে ধরতে ভালোবাসি। এই পেজটা আমার ভিডিও আর গল্পের জায়গা — স্বাগতম!</p>
 </section>
-<h2>ভিডিও</h2>
+<h2>আমার ভিডিও</h2>
 <div class="rule section-rule"></div>
+<p class="intro">আমার দুটো ইউটিউব চ্যানেলে ভিডিও দেখতে পারেন:</p>
 <div class="grid">
-<a class="link-card" href="https://youtu.be/1Yd1ZJt6Dhs">
+<a class="link-card" href="https://youtube.com/@AriferCameray">
 <div class="icon">▶</div>
-<h3>ভিডিও ১</h3>
-<p>YouTube-এ আমার ভিডিও দেখুন</p>
-<span class="more">দেখুন &rarr;</span>
+<h3>আরিফের ক্যামেরায়</h3>
+<p>প্রবাসের জীবন আর গল্পের ভিডিও</p>
+<span class="more">YouTube-এ দেখুন &rarr;</span>
 </a>
-<a class="link-card" href="https://youtu.be/RiYg-9NfN2I">
+<a class="link-card" href="https://youtube.com/@rahmanarifur8860">
 <div class="icon">▶</div>
-<h3>ভিডিও ২</h3>
-<p>YouTube-এ আরেকটি ভিডিও দেখুন</p>
-<span class="more">দেখুন &rarr;</span>
+<h3>Rahman Arifur</h3>
+<p>আরও ভিডিও ও গল্পের চ্যানেল</p>
+<span class="more">YouTube-এ দেখুন &rarr;</span>
 </a>
 </div>
 <section class="card wix">
 <h2>আমার ওয়েবসাইট</h2>
 <div class="rule"></div>
-<p>আরও লেখা আর ছবি দেখতে আমার Wix ওয়েবসাইটে যান।</p>
-<a class="btn" href="https://arifurrahman2012.wixsite.com/arifur-rahman">Wix ওয়েবসাইট খুলুন</a>
+<p>আমার লেখা আর আরও কিছু পেতে আমার Wix ওয়েবসাইটে ঘুরে আসুন।</p>
+<a class="btn" href="https://arif1983pt.wixsite.com/arifurrahman">আরিফুর রহমান — Wix ওয়েবসাইট</a>
+<p class="domain">arif1983pt.wixsite.com/arifurrahman</p>
 </section>
 </main>
 <footer>
 <div class="rule"></div>
-<p>&copy; 2026 আরিফুর রহমান &bull; পর্তুগাল প্রবাসী, গ্রাম তালশহর</p>
+<p>&copy; আরিফুর রহমান &bull; গ্রাম তালশহর থেকে পর্তুগাল</p>
+<p>ভালোবাসা আর গল্প নিয়ে তৈরি ❤️</p>
 </footer>
 </body>
 </html>
