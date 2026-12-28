@@ -95,3 +95,4 @@
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init);
   else init();
 })();
+(function(){var s=document.createElement('style');s.textContent='body{background-color:#fbf7ee!important;background-image:radial-gradient(900px 460px at 50% -140px,rgba(217,185,106,.30),rgba(217,185,106,0) 70%)!important;background-repeat:no-repeat!important;background-size:100% 620px!important}html[data-theme="dark"] body{background-color:#10130f!important;background-image:radial-gradient(900px 460px at 50% -140px,rgba(227,188,103,.16),rgba(227,188,103,0) 70%)!important}';document.head.appendChild(s);})();
