@@ -4,10 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>আমার ভিডিও | আরিফুর রহমান</title>
-<meta name="description" content="আরিফুর রহমানের ভিডিও — কীর্তন, দাদা-বাড়ি, লিসবন আর গ্রামের গল্প।">
+<meta name="description" content="আরিফুর রহমানের ভিডিও — কীর্তন, দাদার বাড়ি, লিসবন আর গ্রামের মুহূর্ত।">
 <link rel="canonical" href="https://arif1983pt.github.io/video.html">
 <meta property="og:title" content="আমার ভিডিও | আরিফুর রহমান">
-<meta property="og:description" content="কীর্তন, দাদা-বাড়ি, লিসবন আর গ্রামের গল্প — আমার ভিডিও।">
+<meta property="og:description" content="কীর্তন, দাদার বাড়ি, লিসবন আর গ্রামের মুহূর্ত।">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://arif1983pt.github.io/video.html">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -15,7 +15,8 @@
 <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+Bengali:wght@500;600;700&family=Hind+Siliguri:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
 :root{--paper:#fbf8f1;--ink:#20231f;--muted:#6b665c;--line:#e6ddcb;--gold:#a87b2d;--green:#1d4d3a;--card:#ffffff}
-*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font-family:'Hind Siliguri',system-ui,sans-serif;line-height:1.75}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:'Hind Siliguri',system-ui,sans-serif;line-height:1.75}
 .wrap{max-width:880px;margin:0 auto;padding:28px 22px 56px}
 .top{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:6px 0 18px;border-bottom:1px solid var(--line)}
 .brand{font-family:'Noto Serif Bengali',serif;font-weight:700;color:var(--green);text-decoration:none;font-size:1.05rem}
@@ -25,23 +26,22 @@
 h1{font-family:'Noto Serif Bengali',serif;font-size:clamp(2rem,6vw,2.9rem);line-height:1.25;margin:0 0 12px;color:var(--green)}
 .rule{width:64px;height:2px;background:var(--gold);margin:16px auto;border-radius:2px}
 .lede{color:var(--muted);max-width:560px;margin:0 auto;font-size:1.05rem}
-h2{font-family:'Noto Serif Bengali',serif;color:var(--green);font-size:1.45rem;margin:44px 0 6px;text-align:center}
-.sub{text-align:center;color:var(--muted);margin:0 0 22px;font-size:.98rem}
-.videos{display:grid;grid-template-columns:1fr;gap:22px}
+h2{font-family:'Noto Serif Bengali',serif;color:var(--green);font-size:1.45rem;margin:44px 0 16px}
+.videos{display:grid;grid-template-columns:1fr;gap:26px;margin-top:36px}
 @media(min-width:720px){.videos{grid-template-columns:1fr 1fr}}
-.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:16px;box-shadow:0 14px 36px rgba(60,48,20,.07)}
-.frame{position:relative;aspect-ratio:16/9;border-radius:12px;overflow:hidden;background:#111}
-.frame iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
-.card h3{font-family:'Noto Serif Bengali',serif;margin:14px 4px 2px;font-size:1.12rem;color:var(--ink)}
-.card p{margin:0 4px 4px;color:var(--muted);font-size:.94rem}
-.reels{display:grid;grid-template-columns:1fr;gap:16px}
-@media(min-width:620px){.reels{grid-template-columns:1fr 1fr}}
-.reel{display:flex;gap:16px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px;text-decoration:none;color:var(--ink);box-shadow:0 14px 36px rgba(60,48,20,.07);transition:transform .2s ease,border-color .2s ease}
-.reel:hover{transform:translateY(-3px);border-color:var(--gold)}
-.play{flex:0 0 52px;width:52px;height:52px;border-radius:50%;border:1px solid var(--gold);color:var(--gold);display:grid;place-items:center;font-size:1.05rem;background:#fdf6e7}
-.reel h3{font-family:'Noto Serif Bengali',serif;margin:0;font-size:1.1rem;line-height:1.4}
-.reel span{color:var(--muted);font-size:.9rem}
-.note{text-align:center;color:var(--muted);font-size:.92rem;margin:22px auto 0;max-width:520px}
+.video{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:14px;box-shadow:0 14px 36px rgba(60,48,20,.07)}
+.frame{aspect-ratio:16/9;border-radius:12px;overflow:hidden;background:#111}
+.frame iframe{width:100%;height:100%;border:0;display:block}
+.video h3{font-family:'Noto Serif Bengali',serif;font-size:1.12rem;margin:14px 4px 2px;line-height:1.45}
+.video p{color:var(--muted);font-size:.94rem;margin:0 4px 6px}
+.reels{display:grid;gap:14px}
+.reel{display:flex;gap:16px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px 18px 14px 14px;text-decoration:none;color:var(--ink);box-shadow:0 10px 28px rgba(60,48,20,.06);transition:transform .2s ease,border-color .2s ease}
+.reel:hover{transform:translateY(-2px);border-color:var(--gold)}
+.reel .thumb{position:relative;flex:0 0 96px;width:96px;aspect-ratio:4/5;border-radius:12px;overflow:hidden;background:#f3ead6}
+.reel .thumb img{width:100%;height:100%;object-fit:cover;display:block}
+.reel .thumb .play{position:absolute;inset:0;margin:auto;width:42px;height:42px;border-radius:50%;display:grid;place-items:center;background:rgba(0,0,0,.48);color:#fff;font-size:1rem;padding-left:3px;box-shadow:0 4px 14px rgba(0,0,0,.35)}
+.reel h3{font-family:'Noto Serif Bengali',serif;font-size:1.08rem;margin:0 0 2px;line-height:1.45}
+.reel p{color:var(--muted);font-size:.92rem;margin:0}
 .nav{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin-top:48px;padding-top:28px;border-top:1px solid var(--line)}
 .btn{display:inline-block;background:var(--green);color:#fff;text-decoration:none;font-weight:600;padding:11px 24px;border-radius:999px}
 .btn.alt{background:transparent;color:var(--green);border:1px solid var(--green)}
@@ -51,36 +51,45 @@ footer{text-align:center;color:var(--muted);font-size:.88rem;margin-top:26px}
 <body>
 <div class="wrap">
 <header class="top"><a class="brand" href="index.html">আরিফুর রহমান</a><a class="back" href="index.html">&larr; হোম</a></header>
-<section class="hero">
-<p class="eyebrow">Arifur Rahman &middot; Video</p>
-<h1>আমার ভিডিও</h1>
-<div class="rule"></div>
-<p class="lede">সুর, স্মৃতি আর পথের গল্প — কিছু মুহূর্ত এখানে রইল।</p>
-</section>
-<h2>YouTube-এ আমার ভিডিও</h2>
-<p class="sub">এখানেই বসে দেখুন।</p>
+<section class="hero"><p class="eyebrow">Arifur Rahman &middot; Videos</p><h1>আমার ভিডিও</h1><div class="rule"></div><p class="lede">কীর্তন, দাদার বাড়ি, লিসবন আর গ্রামের কিছু মুহূর্ত — ভিডিওতে ধরা।</p></section>
 <div class="videos">
-<article class="card">
-<div class="frame"><iframe src="https://www.youtube-nocookie.com/embed/p5rHPI37ywE" title="কীর্তন" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div>
-<h3>কীর্তন</h3><p>সুরের টানে মন ভেসে যায়।</p>
+<article class="video">
+<div class="frame"><iframe src="https://www.youtube.com/embed/p5rHPI37ywE" title="হরে কৃষ্ণ — শ্রী শ্রী রাধা গোবিন্দ মন্দির, তালশহর" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div>
+<h3>হরে কৃষ্ণ</h3>
+<p>শ্রী শ্রী রাধা গোবিন্দ মন্দির, তালশহর</p>
 </article>
-<article class="card">
-<div class="frame"><iframe src="https://www.youtube-nocookie.com/embed/EKNS8z11QBY" title="দাদা-বাড়ি" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div>
-<h3>দাদা-বাড়ি</h3><p>পুরোনো বাড়ি, পুরোনো স্মৃতি।</p>
+<article class="video">
+<div class="frame"><iframe src="https://www.youtube.com/embed/EKNS8z11QBY" title="দাদার বাড়ি — তালশহর" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div>
+<h3>দাদার বাড়ি</h3>
+<p>তালশহর, ব্রাহ্মণবাড়িয়া</p>
 </article>
 </div>
 <h2>Facebook রিল</h2>
-<p class="sub">ছোট ছোট মুহূর্ত, ছোট ছোট গল্প।</p>
 <div class="reels">
-<a class="reel" href="https://facebook.com/reel/1661025341883428/" target="_blank" rel="noopener"><span class="play">&#9654;</span><span><h3>কচ্ছপের সঙ্গে দেখা</h3><span>Facebook-এ দেখুন &rarr;</span></span></a>
-<a class="reel" href="https://facebook.com/reel/1120915964336423/" target="_blank" rel="noopener"><span class="play">&#9654;</span><span><h3>লিসবনের পথে</h3><span>Facebook-এ দেখুন &rarr;</span></span></a>
-<a class="reel" href="https://facebook.com/reel/2054892558527408/" target="_blank" rel="noopener"><span class="play">&#9654;</span><span><h3>দাদা-বাড়ির দিন</h3><span>Facebook-এ দেখুন &rarr;</span></span></a>
-<a class="reel" href="https://facebook.com/reel/1488452833456587/" target="_blank" rel="noopener"><span class="play">&#9654;</span><span><h3>কীর্তনের সুর</h3><span>Facebook-এ দেখুন &rarr;</span></span></a>
-<a class="reel" href="https://facebook.com/reel/2239455476921339/" target="_blank" rel="noopener"><span class="play">&#9654;</span><span><h3>কৃষকের গল্প</h3><span>Facebook-এ দেখুন &rarr;</span></span></a>
+<a class="reel" href="https://www.facebook.com/share/r/1AZrZ1E8qE/" target="_blank" rel="noopener">
+<span class="thumb"><img src="reel1.jpg" alt="কচ্ছপের রিলের প্রিভিউ" loading="lazy"><span class="play">&#9654;</span></span>
+<span><h3>কচ্ছপ</h3><p>Facebook-এ রিলটা দেখুন &rarr;</p></span>
+</a>
+<a class="reel" href="https://www.facebook.com/share/r/14S8yL8C1cZ/" target="_blank" rel="noopener">
+<span class="thumb"><img src="reel2.jpg" alt="লিসবনের রিলের প্রিভিউ" loading="lazy"><span class="play">&#9654;</span></span>
+<span><h3>লিসবন</h3><p>Facebook-এ রিলটা দেখুন &rarr;</p></span>
+</a>
+<a class="reel" href="https://www.facebook.com/share/r/1DkL1vT9vN/" target="_blank" rel="noopener">
+<span class="thumb"><img src="reel3.jpg" alt="দাদার বাড়ির রিলের প্রিভিউ" loading="lazy"><span class="play">&#9654;</span></span>
+<span><h3>দাদার বাড়ি</h3><p>Facebook-এ রিলটা দেখুন &rarr;</p></span>
+</a>
+<a class="reel" href="https://www.facebook.com/share/r/19fE1oZ6xC/" target="_blank" rel="noopener">
+<span class="thumb"><img src="reel4.jpg" alt="কীর্তনের রিলের প্রিভিউ" loading="lazy"><span class="play">&#9654;</span></span>
+<span><h3>কীর্তন</h3><p>Facebook-এ রিলটা দেখুন &rarr;</p></span>
+</a>
+<a class="reel" href="https://www.facebook.com/share/r/1ZzU1rQ9wH/" target="_blank" rel="noopener">
+<span class="thumb"><img src="reel5.jpg" alt="কৃষকের রিলের প্রিভিউ" loading="lazy"><span class="play">&#9654;</span></span>
+<span><h3>কৃষক</h3><p>Facebook-এ রিলটা দেখুন &rarr;</p></span>
+</a>
 </div>
-<p class="note">রিলগুলো Facebook-এ খুলবে।</p>
-<nav class="nav"><a class="btn" href="chobi.html">আমার ছবি</a><a class="btn alt" href="golpo.html">আমার গল্প</a><a class="btn alt" href="index.html">হোম</a></nav>
-<footer>&copy; আরিফুর রহমান &middot; তালশহর, পর্তুগাল</footer>
+<div class="nav"><a class="btn" href="index.html">হোম</a><a class="btn alt" href="chobi.html">আমার ছবি</a><a class="btn alt" href="golpo.html">আমার গল্প</a></div>
+<footer>&copy; <span id="y"></span> আরিফুর রহমান</footer>
 </div>
+<script>document.getElementById('y').textContent=new Date().getFullYear();</script>
 </body>
 </html>
