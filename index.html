@@ -53,6 +53,15 @@ body{background:var(--ivory);color:var(--ink);font-family:'Hind Siliguri',system
 .link-card .icon{font-size:1.9rem;display:block;margin-bottom:8px}
 .link-card h2{font-family:'Noto Serif Bengali',serif;color:var(--green);font-size:1.25rem;margin-bottom:4px}
 .link-card p{color:var(--muted);font-size:.97rem}
+.book-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
+@media(min-width:640px){.book-grid{grid-template-columns:repeat(4,1fr)}}
+.book-card{display:flex;flex-direction:column;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:12px;text-decoration:none;color:var(--ink);box-shadow:0 10px 28px rgba(60,48,20,.06);transition:transform .2s ease,border-color .2s ease}
+.book-card:hover{transform:translateY(-3px);border-color:var(--gold)}
+.book-card .cover{aspect-ratio:3/4;border-radius:10px;overflow:hidden;background:var(--cream);margin-bottom:12px}
+.book-card .cover img{width:100%;height:100%;object-fit:cover;display:block}
+.book-card h3{font-family:'Noto Serif Bengali',serif;color:var(--green);font-size:1.05rem;line-height:1.4}
+.book-card .author{color:var(--muted);font-size:.9rem;margin-bottom:10px}
+.book-card .read{margin-top:auto;color:var(--gold);font-weight:700;font-size:.92rem}
 footer{text-align:center;color:var(--muted);font-size:.9rem;padding:28px 22px 44px;border-top:1px solid var(--line);margin-top:52px}
 </style>
 </head>
@@ -110,6 +119,20 @@ footer{text-align:center;color:var(--muted);font-size:.9rem;padding:28px 22px 44
 <a class="link-card" href="portugal.html"><span class="icon">🇵🇹</span><h2>পর্তুগাল Helpline</h2><p>পর্তুগাল প্রবাসীদের জন্য বাংলায় দরকারি তথ্য।</p></a>
 <a class="link-card" href="khatibbari.html"><span class="icon">🏠</span><h2>খতিব বাড়ি</h2><p>তালশহরের খতিব বাড়ির গল্প আর গ্রুপ।</p></a>
 </div>
+<section class="section" aria-label="ফ্রি বই">
+<h2>📚 ফ্রি বই</h2>
+<p class="lead">কপিরাইট-মুক্ত ক্লাসিক — Internet Archive থেকে পড়ুন।</p>
+<div class="book-grid">
+<a class="book-card" href="https://archive.org/details/pather-panchali" target="_blank" rel="noopener"><span class="cover"><img src="https://archive.org/services/img/pather-panchali" alt="পথের পাঁচালী বইয়ের প্রচ্ছদ" loading="lazy"></span><h3>পথের পাঁচালী</h3><p class="author">বিভূতিভূষণ বন্দ্যোপাধ্যায়</p><span class="read">পড়তে যাও &rarr;</span></a>
+<a class="book-card" href="https://archive.org/details/by_20250220" target="_blank" rel="noopener"><span class="cover"><img src="https://archive.org/services/img/by_20250220" alt="দেবদাস বইয়ের প্রচ্ছদ" loading="lazy"></span><h3>দেবদাস</h3><p class="author">শরৎচন্দ্র চট্টোপাধ্যায়</p><span class="read">পড়তে যাও &rarr;</span></a>
+<a class="book-card" href="https://archive.org/details/dli.bengal.10689.6665" target="_blank" rel="noopener"><span class="cover"><img src="https://archive.org/services/img/dli.bengal.10689.6665" alt="গোরা বইয়ের প্রচ্ছদ" loading="lazy"></span><h3>গোরা</h3><p class="author">রবীন্দ্রনাথ ঠাকুর</p><span class="read">পড়তে যাও &rarr;</span></a>
+<a class="book-card" href="https://archive.org/details/by_20250522" target="_blank" rel="noopener"><span class="cover"><img src="https://archive.org/services/img/by_20250522" alt="শ্রীকান্ত বইয়ের প্রচ্ছদ" loading="lazy"></span><h3>শ্রীকান্ত</h3><p class="author">শরৎচন্দ্র চট্টোপাধ্যায়</p><span class="read">পড়তে যাও &rarr;</span></a>
+<a class="book-card" href="https://archive.org/details/aaranyk-bibhutibhusan-bandopadhyay" target="_blank" rel="noopener"><span class="cover"><img src="https://archive.org/services/img/aaranyk-bibhutibhusan-bandopadhyay" alt="আরণ্যক বইয়ের প্রচ্ছদ" loading="lazy"></span><h3>আরণ্যক</h3><p class="author">বিভূতিভূষণ বন্দ্যোপাধ্যায়</p><span class="read">পড়তে যাও &rarr;</span></a>
+<a class="book-card" href="https://archive.org/details/dli.bengal.10689.15541" target="_blank" rel="noopener"><span class="cover"><img src="https://archive.org/services/img/dli.bengal.10689.15541" alt="কপালকুণ্ডলা বইয়ের প্রচ্ছদ" loading="lazy"></span><h3>কপালকুণ্ডলা</h3><p class="author">বঙ্কিমচন্দ্র চট্টোপাধ্যায়</p><span class="read">পড়তে যাও &rarr;</span></a>
+<a class="book-card" href="https://archive.org/details/by_20250222_20250222_1801" target="_blank" rel="noopener"><span class="cover"><img src="https://archive.org/services/img/by_20250222_20250222_1801" alt="দুর্গেশনন্দিনী বইয়ের প্রচ্ছদ" loading="lazy"></span><h3>দুর্গেশনন্দিনী</h3><p class="author">বঙ্কিমচন্দ্র চট্টোপাধ্যায়</p><span class="read">পড়তে যাও &rarr;</span></a>
+<a class="book-card" href="https://archive.org/details/20230529_20230529_0606" target="_blank" rel="noopener"><span class="cover"><img src="https://archive.org/services/img/20230529_20230529_0606" alt="পদ্মা নদীর মাঝি বইয়ের প্রচ্ছদ" loading="lazy"></span><h3>পদ্মা নদীর মাঝি</h3><p class="author">মানিক বন্দ্যোপাধ্যায়</p><span class="read">পড়তে যাও &rarr;</span></a>
+</div>
+</section>
 </main>
 <footer>&copy; <span id="y"></span> আরিফুর রহমান &middot; তালশহর, পর্তুগাল</footer>
 <script>document.getElementById('y').textContent=new Date().getFullYear();</script>
