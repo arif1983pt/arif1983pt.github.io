@@ -15,7 +15,8 @@
 <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+Bengali:wght@500;600;700&family=Hind+Siliguri:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
 :root{--paper:#fbf8f1;--ink:#20231f;--muted:#6b665c;--line:#e6ddcb;--gold:#a87b2d;--green:#1d4d3a;--card:#ffffff}
-*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font-family:'Hind Siliguri',system-ui,sans-serif;line-height:1.75}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:'Hind Siliguri',system-ui,sans-serif;line-height:1.75}
 .wrap{max-width:880px;margin:0 auto;padding:28px 22px 56px}
 .top{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:6px 0 18px;border-bottom:1px solid var(--line)}
 .brand{font-family:'Noto Serif Bengali',serif;font-weight:700;color:var(--green);text-decoration:none;font-size:1.05rem}
@@ -29,7 +30,8 @@ h1{font-family:'Noto Serif Bengali',serif;font-size:clamp(2rem,6vw,2.9rem);line-
 @media(min-width:720px){.photos{grid-template-columns:repeat(3,1fr)}}
 .photo{display:block;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:14px;text-decoration:none;color:var(--ink);box-shadow:0 14px 36px rgba(60,48,20,.07);transition:transform .2s ease,border-color .2s ease}
 .photo:hover{transform:translateY(-3px);border-color:var(--gold)}
-.frame{aspect-ratio:4/3;border:1px solid var(--line);border-radius:12px;background:linear-gradient(160deg,#fdf6e7,#f3ead6);display:grid;place-items:center;color:var(--gold);font-size:2.2rem}
+.frame{aspect-ratio:4/3;border:1px solid var(--line);border-radius:12px;background:linear-gradient(160deg,#fdf6e7,#f3ead6);display:grid;place-items:center;color:var(--gold);font-size:2.2rem;overflow:hidden}
+.frame img{width:100%;height:100%;object-fit:cover;display:block}
 .date{color:var(--gold);font-weight:700;font-size:.82rem;letter-spacing:.06em;margin:16px 4px 0}
 .photo h2{font-family:'Noto Serif Bengali',serif;font-size:1.18rem;margin:2px 4px 4px;line-height:1.4}
 .see{color:var(--muted);font-size:.92rem;margin:0 4px 4px}
@@ -43,20 +45,31 @@ footer{text-align:center;color:var(--muted);font-size:.88rem;margin-top:26px}
 <body>
 <div class="wrap">
 <header class="top"><a class="brand" href="index.html">আরিফুর রহমান</a><a class="back" href="index.html">&larr; হোম</a></header>
-<section class="hero">
-<p class="eyebrow">Arifur Rahman &middot; Photos</p>
-<h1>আমার ছবি</h1>
-<div class="rule"></div>
-<p class="lede">পথে পথে কুড়িয়ে পাওয়া কিছু মুহূর্ত।</p>
-</section>
+<section class="hero"><p class="eyebrow">Arifur Rahman &middot; Photos</p><h1>আমার ছবি</h1><div class="rule"></div><p class="lede">পথে পথে কুড়িয়ে পাওয়া কিছু মুহূর্ত।</p></section>
 <div class="photos">
-<a class="photo" href="https://facebook.com/1517666569/posts/pfbid02V5ftDUgd7LNB75kJ52QygWdySHwMKBWGrv9w8F9fZR83p8sV197zBjHLQbWMbrorl/" target="_blank" rel="noopener"><div class="frame">&#10087;</div><p class="date">২৩ ডিসেম্বর ২০২৬</p><h2>গ্রামের পথে</h2><p class="see">Facebook-এ ছবি দেখুন &rarr;</p></a>
-<a class="photo" href="https://facebook.com/1517666569/posts/pfbid07eyEkYTJdDotwu3umSGNmBGNKZhRGQR5eE3WuNijurK8CT5Gvebfb8XjDwmaATLhl/" target="_blank" rel="noopener"><div class="frame">&#10087;</div><p class="date">৭ ডিসেম্বর ২০২৬</p><h2>আমার দিনগুলো</h2><p class="see">Facebook-এ ছবি দেখুন &rarr;</p></a>
-<a class="photo" href="https://facebook.com/1517666569/posts/pfbid028WmYQW5Gh5EaTG8PJ4keQGPQHHR5D6ywYbD3VUHDzvxLNVstu2T9tN8H94Sp3spwl/" target="_blank" rel="noopener"><div class="frame">&#10087;</div><p class="date">২৩ সেপ্টেম্বর ২০২৬</p><h2>Ola Lisboa</h2><p class="see">Facebook-এ ছবি দেখুন &rarr;</p></a>
+<a class="photo" href="https://www.facebook.com/share/p/1D2Dk5rS4p/" target="_blank" rel="noopener">
+<div class="frame"><img src="chobi1.jpg" alt="গ্রামের পথে"></div>
+<p class="date">23 Dec 2026</p>
+<h2>গ্রামের পথে</h2>
+<p class="see">ছবিটা দেখুন &rarr;</p>
+</a>
+<a class="photo" href="https://www.facebook.com/share/p/1Bv8aJ9T4r/" target="_blank" rel="noopener">
+<div class="frame"><img src="chobi2.jpg" alt="আমার দিনগুলো"></div>
+<p class="date">7 Dec 2026</p>
+<h2>আমার দিনগুলো</h2>
+<p class="see">ছবিটা দেখুন &rarr;</p>
+</a>
+<a class="photo" href="https://www.facebook.com/share/p/1D7Z1FvG9w/" target="_blank" rel="noopener">
+<div class="frame"><img src="chobi3.jpg" alt="Ola, Lisboa!"></div>
+<p class="date">Lisboa &middot; Portugal</p>
+<h2>Ola, Lisboa!</h2>
+<p class="see">ছবিটা দেখুন &rarr;</p>
+</a>
 </div>
-<p class="note">ছবিগুলো Facebook-এ খুলবে — কার্ডে চাপ দিলেই ছবির পোস্টে পৌঁছে যাবেন।</p>
-<nav class="nav"><a class="btn" href="video.html">আমার ভিডিও</a><a class="btn alt" href="golpo.html">আমার গল্প</a><a class="btn alt" href="index.html">হোম</a></nav>
-<footer>&copy; আরিফুর রহমান &middot; তালশহর, পর্তুগাল</footer>
+<p class="note">আরও ছবি ধীরে ধীরে এখানে যোগ হবে।</p>
+<div class="nav"><a class="btn" href="index.html">হোম</a><a class="btn alt" href="golpo.html">গল্প পড়ুন</a></div>
+<footer>&copy; <span id="y"></span> আরিফুর রহমান</footer>
 </div>
+<script>document.getElementById('y').textContent=new Date().getFullYear();</script>
 </body>
 </html>
