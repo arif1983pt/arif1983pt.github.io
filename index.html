@@ -36,6 +36,16 @@ body{background:var(--ivory);color:var(--ink);font-family:'Hind Siliguri',system
 .section{margin-top:36px}
 .section h2{font-family:'Noto Serif Bengali',serif;color:var(--green);font-size:1.5rem;text-align:center;margin-bottom:6px}
 .section .lead{text-align:center;color:var(--muted);margin-bottom:18px}
+.share-buttons{display:flex;flex-wrap:wrap;gap:12px;justify-content:center}
+.share-btn{display:inline-flex;align-items:center;gap:8px;text-decoration:none;font-weight:700;padding:11px 22px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer;font-family:inherit;font-size:1rem}
+.info-grid{display:grid;grid-template-columns:1fr;gap:16px}
+@media(min-width:640px){.info-grid{grid-template-columns:1fr 1fr}}
+.info-card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px;box-shadow:0 10px 28px rgba(60,48,20,.06)}
+.info-card h3{font-family:'Noto Serif Bengali',serif;color:var(--green);font-size:1.2rem;margin-bottom:6px}
+.weather-line{font-size:1.05rem;margin-bottom:12px}
+.prayer{list-style:none;display:grid;gap:4px}
+.prayer li{display:flex;justify-content:space-between;border-top:1px dashed var(--line);padding:5px 0}
+.euro-line{text-align:center;font-size:1.08rem;font-weight:600;margin-top:18px;background:var(--card);border:1px solid var(--line);border-radius:999px;padding:12px 18px}
 .video-frame{aspect-ratio:16/9;border-radius:18px;overflow:hidden;border:1px solid var(--line);box-shadow:0 14px 36px rgba(60,48,20,.10);background:#000}
 .video-frame iframe{width:100%;height:100%;border:0;display:block}
 .photo-row{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
@@ -53,6 +63,7 @@ body{background:var(--ivory);color:var(--ink);font-family:'Hind Siliguri',system
 .link-card .icon{font-size:1.9rem;display:block;margin-bottom:8px}
 .link-card h2{font-family:'Noto Serif Bengali',serif;color:var(--green);font-size:1.25rem;margin-bottom:4px}
 .link-card p{color:var(--muted);font-size:.97rem}
+.book-search{display:block;width:100%;max-width:420px;margin:0 auto 20px;padding:12px 18px;border:1px solid var(--line);border-radius:999px;background:var(--card);color:var(--ink);font-family:inherit;font-size:1rem;text-align:center}
 .book-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
 @media(min-width:640px){.book-grid{grid-template-columns:repeat(4,1fr)}}
 .book-card{display:flex;flex-direction:column;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:12px;text-decoration:none;color:var(--ink);box-shadow:0 10px 28px rgba(60,48,20,.06);transition:transform .2s ease,border-color .2s ease}
@@ -62,7 +73,11 @@ body{background:var(--ivory);color:var(--ink);font-family:'Hind Siliguri',system
 .book-card h3{font-family:'Noto Serif Bengali',serif;color:var(--green);font-size:1.05rem;line-height:1.4}
 .book-card .author{color:var(--muted);font-size:.9rem;margin-bottom:10px}
 .book-card .read{margin-top:auto;color:var(--gold);font-weight:700;font-size:.92rem}
+.no-result{text-align:center;color:var(--muted);display:none;margin-top:14px}
+.guestbook{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:28px 26px;text-align:center;box-shadow:0 14px 36px rgba(60,48,20,.07)}
+.guestbook p{color:var(--muted);margin-bottom:18px}
 footer{text-align:center;color:var(--muted);font-size:.9rem;padding:28px 22px 44px;border-top:1px solid var(--line);margin-top:52px}
+.visitor-counter{margin-top:12px}
 </style>
 </head>
 <body>
@@ -83,8 +98,26 @@ footer{text-align:center;color:var(--muted);font-size:.9rem;padding:28px 22px 44
 <a class="alt" href="https://www.facebook.com/arif1983pt" target="_blank" rel="noopener">📘 Facebook প্রোফাইল</a>
 </div>
 </section>
+<section class="section" aria-label="শেয়ার করুন">
+<h2>শেয়ার করুন</h2>
+<p class="lead">ভালো লাগলে বন্ধুদের সাথে এই পেজটি শেয়ার করুন।</p>
+<div class="share-buttons">
+<a class="share-btn" href="https://wa.me/?text=%E0%A6%86%E0%A6%B0%E0%A6%BF%E0%A6%AB%E0%A7%81%E0%A6%B0%20%E0%A6%B0%E0%A6%B9%E0%A6%AE%E0%A6%BE%E0%A6%A8%20%E2%80%94%20https%3A%2F%2Farif1983pt.github.io%2F" target="_blank" rel="noopener">💬 WhatsApp</a>
+<a class="share-btn" href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Farif1983pt.github.io%2F" target="_blank" rel="noopener">📘 Facebook</a>
+<button class="share-btn" type="button" id="copy-link">🔗 লিংক কপি করুন</button>
+</div>
+</section>
+<section class="section" aria-label="আজকের আবহাওয়া ও নামাজের সময়">
+<h2>আজকের আবহাওয়া ও নামাজের সময়</h2>
+<p class="lead">ঢাকা ও লিসবন — পেজ খুললেই হালনাগাদ তথ্য</p>
+<div class="info-grid">
+<div class="info-card"><h3>🇧🇩 ঢাকা</h3><p class="weather-line" id="weather-dhaka">আবহাওয়া লোড হচ্ছে…</p><ul class="prayer" id="prayer-dhaka"><li>নামাজের সময় লোড হচ্ছে…</li></ul></div>
+<div class="info-card"><h3>🇵🇹 লিসবন</h3><p class="weather-line" id="weather-lisbon">আবহাওয়া লোড হচ্ছে…</p><ul class="prayer" id="prayer-lisbon"><li>নামাজের সময় লোড হচ্ছে…</li></ul></div>
+</div>
+<p class="euro-line" id="euro-rate">💶 ইউরো–টাকার রেট লোড হচ্ছে…</p>
+</section>
 <section class="section" aria-label="সর্বশেষ ভিডিও">
-<h2>সর্বশেষ ভিডিও</h2>
+<h2>সর্বশেষ ভিডিও<span class="new-badge">নতুন</span></h2>
 <p class="lead">হরে কৃষ্ণ — শ্রী শ্রী রাধা গোবিন্দ মন্দির, তালশহর</p>
 <div class="video-frame"><iframe src="https://www.youtube.com/embed/p5rHPI37ywE" title="হরে কৃষ্ণ — শ্রী শ্রী রাধা গোবিন্দ মন্দির, তালশহর" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div>
 </section>
@@ -98,7 +131,7 @@ footer{text-align:center;color:var(--muted);font-size:.9rem;padding:28px 22px 44
 </div>
 </section>
 <section class="section" aria-label="আমার গল্প">
-<h2>আমার গল্প</h2>
+<h2>আমার গল্প<span class="new-badge">নতুন</span></h2>
 <div class="story-teaser">
 <p class="first-line">“আমি আমার দাদাকে কখনো দেখিনি।”</p>
 <a class="btn" href="golpo.html">গল্পটা পড়ুন &rarr;</a>
@@ -122,19 +155,60 @@ footer{text-align:center;color:var(--muted);font-size:.9rem;padding:28px 22px 44
 <section class="section" aria-label="ফ্রি বই">
 <h2>📚 ফ্রি বই</h2>
 <p class="lead">কপিরাইট-মুক্ত ক্লাসিক — Internet Archive থেকে পড়ুন।</p>
-<div class="book-grid">
-<a class="book-card" href="https://archive.org/details/pather-panchali" target="_blank" rel="noopener"><span class="cover"><img src="https://archive.org/services/img/pather-panchali" alt="পথের পাঁচালী বইয়ের প্রচ্ছদ" loading="lazy"></span><h3>পথের পাঁচালী</h3><p class="author">বিভূতিভূষণ বন্দ্যোপাধ্যায়</p><span class="read">পড়তে যাও &rarr;</span></a>
-<a class="book-card" href="https://archive.org/details/by_20250220" target="_blank" rel="noopener"><span class="cover"><img src="https://archive.org/services/img/by_20250220" alt="দেবদাস বইয়ের প্রচ্ছদ" loading="lazy"></span><h3>দেবদাস</h3><p class="author">শরৎচন্দ্র চট্টোপাধ্যায়</p><span class="read">পড়তে যাও &rarr;</span></a>
-<a class="book-card" href="https://archive.org/details/dli.bengal.10689.6665" target="_blank" rel="noopener"><span class="cover"><img src="https://archive.org/services/img/dli.bengal.10689.6665" alt="গোরা বইয়ের প্রচ্ছদ" loading="lazy"></span><h3>গোরা</h3><p class="author">রবীন্দ্রনাথ ঠাকুর</p><span class="read">পড়তে যাও &rarr;</span></a>
-<a class="book-card" href="https://archive.org/details/by_20250522" target="_blank" rel="noopener"><span class="cover"><img src="https://archive.org/services/img/by_20250522" alt="শ্রীকান্ত বইয়ের প্রচ্ছদ" loading="lazy"></span><h3>শ্রীকান্ত</h3><p class="author">শরৎচন্দ্র চট্টোপাধ্যায়</p><span class="read">পড়তে যাও &rarr;</span></a>
-<a class="book-card" href="https://archive.org/details/aaranyk-bibhutibhusan-bandopadhyay" target="_blank" rel="noopener"><span class="cover"><img src="https://archive.org/services/img/aaranyk-bibhutibhusan-bandopadhyay" alt="আরণ্যক বইয়ের প্রচ্ছদ" loading="lazy"></span><h3>আরণ্যক</h3><p class="author">বিভূতিভূষণ বন্দ্যোপাধ্যায়</p><span class="read">পড়তে যাও &rarr;</span></a>
-<a class="book-card" href="https://archive.org/details/dli.bengal.10689.15541" target="_blank" rel="noopener"><span class="cover"><img src="https://archive.org/services/img/dli.bengal.10689.15541" alt="কপালকুণ্ডলা বইয়ের প্রচ্ছদ" loading="lazy"></span><h3>কপালকুণ্ডলা</h3><p class="author">বঙ্কিমচন্দ্র চট্টোপাধ্যায়</p><span class="read">পড়তে যাও &rarr;</span></a>
-<a class="book-card" href="https://archive.org/details/by_20250222_20250222_1801" target="_blank" rel="noopener"><span class="cover"><img src="https://archive.org/services/img/by_20250222_20250222_1801" alt="দুর্গেশনন্দিনী বইয়ের প্রচ্ছদ" loading="lazy"></span><h3>দুর্গেশনন্দিনী</h3><p class="author">বঙ্কিমচন্দ্র চট্টোপাধ্যায়</p><span class="read">পড়তে যাও &rarr;</span></a>
-<a class="book-card" href="https://archive.org/details/20230529_20230529_0606" target="_blank" rel="noopener"><span class="cover"><img src="https://archive.org/services/img/20230529_20230529_0606" alt="পদ্মা নদীর মাঝি বইয়ের প্রচ্ছদ" loading="lazy"></span><h3>পদ্মা নদীর মাঝি</h3><p class="author">মানিক বন্দ্যোপাধ্যায়</p><span class="read">পড়তে যাও &rarr;</span></a>
+<input class="book-search" type="search" id="book-search" placeholder="🔎 বই বা লেখকের নাম খুঁজুন…" aria-label="বই খুঁজুন">
+<div class="book-grid" id="book-grid">
+<a class="book-card" data-search="পথের পাঁচালী বিভূতিভূষণ" href="https://archive.org/details/pather-panchali" target="_blank" rel="noopener"><span class="cover"><img src="https://archive.org/services/img/pather-panchali" alt="পথের পাঁচালী বইয়ের প্রচ্ছদ" loading="lazy"></span><h3>পথের পাঁচালী</h3><p class="author">বিভূতিভূষণ বন্দ্যোপাধ্যায়</p><span class="read">পড়তে যাও &rarr;</span></a>
+<a class="book-card" data-search="দেবদাস শরৎচন্দ্র" href="https://archive.org/details/by_20250220" target="_blank" rel="noopener"><span class="cover"><img src="https://archive.org/services/img/by_20250220" alt="দেবদাস বইয়ের প্রচ্ছদ" loading="lazy"></span><h3>দেবদাস</h3><p class="author">শরৎচন্দ্র চট্টোপাধ্যায়</p><span class="read">পড়তে যাও &rarr;</span></a>
+<a class="book-card" data-search="গোরা রবীন্দ্রনাথ" href="https://archive.org/details/dli.bengal.10689.6665" target="_blank" rel="noopener"><span class="cover"><img src="https://archive.org/services/img/dli.bengal.10689.6665" alt="গোরা বইয়ের প্রচ্ছদ" loading="lazy"></span><h3>গোরা</h3><p class="author">রবীন্দ্রনাথ ঠাকুর</p><span class="read">পড়তে যাও &rarr;</span></a>
+<a class="book-card" data-search="শ্রীকান্ত শরৎচন্দ্র" href="https://archive.org/details/by_20250522" target="_blank" rel="noopener"><span class="cover"><img src="https://archive.org/services/img/by_20250522" alt="শ্রীকান্ত বইয়ের প্রচ্ছদ" loading="lazy"></span><h3>শ্রীকান্ত</h3><p class="author">শরৎচন্দ্র চট্টোপাধ্যায়</p><span class="read">পড়তে যাও &rarr;</span></a>
+<a class="book-card" data-search="আরণ্যক বিভূতিভূষণ" href="https://archive.org/details/aaranyk-bibhutibhusan-bandopadhyay" target="_blank" rel="noopener"><span class="cover"><img src="https://archive.org/services/img/aaranyk-bibhutibhusan-bandopadhyay" alt="আরণ্যক বইয়ের প্রচ্ছদ" loading="lazy"></span><h3>আরণ্যক</h3><p class="author">বিভূতিভূষণ বন্দ্যোপাধ্যায়</p><span class="read">পড়তে যাও &rarr;</span></a>
+<a class="book-card" data-search="কপালকুণ্ডলা বঙ্কিমচন্দ্র" href="https://archive.org/details/dli.bengal.10689.15541" target="_blank" rel="noopener"><span class="cover"><img src="https://archive.org/services/img/dli.bengal.10689.15541" alt="কপালকুণ্ডলা বইয়ের প্রচ্ছদ" loading="lazy"></span><h3>কপালকুণ্ডলা</h3><p class="author">বঙ্কিমচন্দ্র চট্টোপাধ্যায়</p><span class="read">পড়তে যাও &rarr;</span></a>
+<a class="book-card" data-search="দুর্গেশনন্দিনী বঙ্কিমচন্দ্র" href="https://archive.org/details/by_20250222_20250222_1801" target="_blank" rel="noopener"><span class="cover"><img src="https://archive.org/services/img/by_20250222_20250222_1801" alt="দুর্গেশনন্দিনী বইয়ের প্রচ্ছদ" loading="lazy"></span><h3>দুর্গেশনন্দিনী</h3><p class="author">বঙ্কিমচন্দ্র চট্টোপাধ্যায়</p><span class="read">পড়তে যাও &rarr;</span></a>
+<a class="book-card" data-search="পদ্মা নদীর মাঝি মানিক" href="https://archive.org/details/20230529_20230529_0606" target="_blank" rel="noopener"><span class="cover"><img src="https://archive.org/services/img/20230529_20230529_0606" alt="পদ্মা নদীর মাঝি বইয়ের প্রচ্ছদ" loading="lazy"></span><h3>পদ্মা নদীর মাঝি</h3><p class="author">মানিক বন্দ্যোপাধ্যায়</p><span class="read">পড়তে যাও &rarr;</span></a>
+<a class="book-card" data-search="চাঁদের পাহাড় বিভূতিভূষণ" href="https://archive.org/details/ChanderPahar" target="_blank" rel="noopener"><span class="cover"><img src="https://archive.org/services/img/ChanderPahar" alt="চাঁদের পাহাড় বইয়ের প্রচ্ছদ" loading="lazy"></span><h3>চাঁদের পাহাড়</h3><p class="author">বিভূতিভূষণ বন্দ্যোপাধ্যায়</p><span class="read">পড়তে যাও &rarr;</span></a>
+<a class="book-card" data-search="অপরাজিত বিভূতিভূষণ" href="https://archive.org/details/dli.bengal.10689.20976" target="_blank" rel="noopener"><span class="cover"><img src="https://archive.org/services/img/dli.bengal.10689.20976" alt="অপরাজিত বইয়ের প্রচ্ছদ" loading="lazy"></span><h3>অপরাজিত</h3><p class="author">বিভূতিভূষণ বন্দ্যোপাধ্যায়</p><span class="read">পড়তে যাও &rarr;</span></a>
+<a class="book-card" data-search="পরিণীতা শরৎচন্দ্র" href="https://archive.org/details/by_20250522_20250522_1926" target="_blank" rel="noopener"><span class="cover"><img src="https://archive.org/services/img/by_20250522_20250522_1926" alt="পরিণীতা বইয়ের প্রচ্ছদ" loading="lazy"></span><h3>পরিণীতা</h3><p class="author">শরৎচন্দ্র চট্টোপাধ্যায়</p><span class="read">পড়তে যাও &rarr;</span></a>
+<a class="book-card" data-search="বড়দিদি শরৎচন্দ্র" href="https://archive.org/details/BarodidiSharatChandraChattopadhyay" target="_blank" rel="noopener"><span class="cover"><img src="https://archive.org/services/img/BarodidiSharatChandraChattopadhyay" alt="বড়দিদি বইয়ের প্রচ্ছদ" loading="lazy"></span><h3>বড়দিদি</h3><p class="author">শরৎচন্দ্র চট্টোপাধ্যায়</p><span class="read">পড়তে যাও &rarr;</span></a>
+<a class="book-card" data-search="চরিত্রহীন শরৎচন্দ্র" href="https://archive.org/details/dli.bengal.10689.23142" target="_blank" rel="noopener"><span class="cover"><img src="https://archive.org/services/img/dli.bengal.10689.23142" alt="চরিত্রহীন বইয়ের প্রচ্ছদ" loading="lazy"></span><h3>চরিত্রহীন</h3><p class="author">শরৎচন্দ্র চট্টোপাধ্যায়</p><span class="read">পড়তে যাও &rarr;</span></a>
+<a class="book-card" data-search="গৃহদাহ শরৎচন্দ্র" href="https://archive.org/details/dli.bengal.10689.4014" target="_blank" rel="noopener"><span class="cover"><img src="https://archive.org/services/img/dli.bengal.10689.4014" alt="গৃহদাহ বইয়ের প্রচ্ছদ" loading="lazy"></span><h3>গৃহদাহ</h3><p class="author">শরৎচন্দ্র চট্টোপাধ্যায়</p><span class="read">পড়তে যাও &rarr;</span></a>
+<a class="book-card" data-search="শেষ প্রশ্ন শরৎচন্দ্র" href="https://archive.org/details/dli.bengal.10689.18738" target="_blank" rel="noopener"><span class="cover"><img src="https://archive.org/services/img/dli.bengal.10689.18738" alt="শেষ প্রশ্ন বইয়ের প্রচ্ছদ" loading="lazy"></span><h3>শেষ প্রশ্ন</h3><p class="author">শরৎচন্দ্র চট্টোপাধ্যায়</p><span class="read">পড়তে যাও &rarr;</span></a>
+<a class="book-card" data-search="বিষবৃক্ষ বঙ্কিমচন্দ্র" href="https://archive.org/details/dli.ministry.25318" target="_blank" rel="noopener"><span class="cover"><img src="https://archive.org/services/img/dli.ministry.25318" alt="বিষবৃক্ষ বইয়ের প্রচ্ছদ" loading="lazy"></span><h3>বিষবৃক্ষ</h3><p class="author">বঙ্কিমচন্দ্র চট্টোপাধ্যায়</p><span class="read">পড়তে যাও &rarr;</span></a>
+<a class="book-card" data-search="আনন্দমঠ বঙ্কিমচন্দ্র" href="https://archive.org/details/dli.bengal.10689.4568" target="_blank" rel="noopener"><span class="cover"><img src="https://archive.org/services/img/dli.bengal.10689.4568" alt="আনন্দমঠ বইয়ের প্রচ্ছদ" loading="lazy"></span><h3>আনন্দমঠ</h3><p class="author">বঙ্কিমচন্দ্র চট্টোপাধ্যায়</p><span class="read">পড়তে যাও &rarr;</span></a>
+<a class="book-card" data-search="রাজসিংহ বঙ্কিমচন্দ্র" href="https://archive.org/details/dli.bengal.10689.15646" target="_blank" rel="noopener"><span class="cover"><img src="https://archive.org/services/img/dli.bengal.10689.15646" alt="রাজসিংহ বইয়ের প্রচ্ছদ" loading="lazy"></span><h3>রাজসিংহ</h3><p class="author">বঙ্কিমচন্দ্র চট্টোপাধ্যায়</p><span class="read">পড়তে যাও &rarr;</span></a>
+<a class="book-card" data-search="ঘরে বাইরে রবীন্দ্রনাথ" href="https://archive.org/details/dli.bengal.10689.22455" target="_blank" rel="noopener"><span class="cover"><img src="https://archive.org/services/img/dli.bengal.10689.22455" alt="ঘরে বাইরে বইয়ের প্রচ্ছদ" loading="lazy"></span><h3>ঘরে বাইরে</h3><p class="author">রবীন্দ্রনাথ ঠাকুর</p><span class="read">পড়তে যাও &rarr;</span></a>
+<a class="book-card" data-search="শেষের কবিতা রবীন্দ্রনাথ" href="https://archive.org/details/dli.ministry.26882" target="_blank" rel="noopener"><span class="cover"><img src="https://archive.org/services/img/dli.ministry.26882" alt="শেষের কবিতা বইয়ের প্রচ্ছদ" loading="lazy"></span><h3>শেষের কবিতা</h3><p class="author">রবীন্দ্রনাথ ঠাকুর</p><span class="read">পড়তে যাও &rarr;</span></a>
+</div>
+<p class="no-result" id="book-no-result">কোনো বই পাওয়া যায়নি।</p>
+</section>
+<section class="section" aria-label="অতিথি বই">
+<h2>✍️ অতিথি বই</h2>
+<div class="guestbook">
+<p>আপনার মতামত জানাতে চাইলে Messenger-এ মেসেজ করুন অথবা Facebook-এ মন্তব্য করুন — সেখানেই সবার বার্তা জমা হবে।</p>
+<div class="group-buttons">
+<a class="btn" href="https://m.me/arif1983pt" target="_blank" rel="noopener">💬 Messenger-এ লিখুন</a>
+<a class="btn alt" href="https://www.facebook.com/arif1983pt" target="_blank" rel="noopener">📘 Facebook-এ মন্তব্য করুন</a>
+</div>
 </div>
 </section>
 </main>
-<footer>&copy; <span id="y"></span> আরিফুর রহমান &middot; তালশহর, পর্তুগাল</footer>
-<script>document.getElementById('y').textContent=new Date().getFullYear();</script>
+<footer>&copy; <span id="y"></span> আরিফুর রহমান &middot; তালশহর, পর্তুগাল
+<p class="visitor-counter">👀 দর্শনার্থী: <img src="https://hits.sh/arif1983pt.github.io.svg?style=flat&label=visitors&color=1d4d3a" alt="দর্শনার্থীর সংখ্যা" loading="lazy"></p>
+</footer>
+<script src="theme.js"></script>
+<script>
+document.getElementById('y').textContent=new Date().getFullYear();
+var bnDigits=function(s){return String(s).replace(/[0-9]/g,function(d){return '০১২৩৪৫৬৭৮৯'[d];});};
+document.getElementById('copy-link').addEventListener('click',function(){var btn=this;var done=function(){btn.textContent='✅ লিংক কপি হয়েছে';setTimeout(function(){btn.textContent='🔗 লিংক কপি করুন';},2000);};if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText('https://arif1983pt.github.io/').then(done).catch(function(){prompt('লিংকটি কপি করুন:','https://arif1983pt.github.io/');});}else{prompt('লিংকটি কপি করুন:','https://arif1983pt.github.io/');}});
+var bookSearch=document.getElementById('book-search');
+bookSearch.addEventListener('input',function(){var q=bookSearch.value.trim();var visible=0;document.querySelectorAll('#book-grid .book-card').forEach(function(card){var show=!q||card.getAttribute('data-search').indexOf(q)>-1;card.style.display=show?'':'none';if(show)visible++;});document.getElementById('book-no-result').style.display=visible?'none':'block';});
+var conditions={0:'☀️ পরিষ্কার আকাশ',1:'🌤️ প্রায় পরিষ্কার',2:'⛅ আংশিক মেঘলা',3:'☁️ মেঘলা',45:'🌫️ কুয়াশা',48:'🌫️ কুয়াশা',51:'🌦️ হালকা গুঁড়ি বৃষ্টি',53:'🌦️ গুঁড়ি বৃষ্টি',55:'🌦️ ঘন গুঁড়ি বৃষ্টি',56:'🌦️ হিম গুঁড়ি বৃষ্টি',57:'🌦️ হিম গুঁড়ি বৃষ্টি',61:'🌧️ হালকা বৃষ্টি',63:'🌧️ বৃষ্টি',65:'🌧️ ভারী বৃষ্টি',66:'🌧️ হিম বৃষ্টি',67:'🌧️ হিম বৃষ্টি',71:'🌨️ হালকা তুষার',73:'🌨️ তুষার',75:'❄️ ভারী তুষার',77:'🌨️ তুষারকণা',80:'🌦️ হালকা বৃষ্টির ঝাপটা',81:'🌧️ বৃষ্টির ঝাপটা',82:'⛈️ ভারী বৃষ্টির ঝাপটা',85:'🌨️ তুষারের ঝাপটা',86:'🌨️ তুষারের ঝাপটা',95:'⛈️ বজ্রঝড়',96:'⛈️ শিলাসহ বজ্রঝড়',99:'⛈️ শিলাসহ বজ্রঝড়'};
+function loadWeather(elId,lat,lon){fetch('https://api.open-meteo.com/v1/forecast?latitude='+lat+'&longitude='+lon+'&current=temperature_2m,weather_code').then(function(r){return r.json();}).then(function(d){var c=d.current;document.getElementById(elId).textContent=(conditions[c.weather_code]||'🌡️')+' · '+bnDigits(Math.round(c.temperature_2m))+'°C';}).catch(function(){document.getElementById(elId).textContent='আবহাওয়া পাওয়া যায়নি।';});}
+loadWeather('weather-dhaka',23.81,90.41);
+loadWeather('weather-lisbon',38.72,-9.14);
+function loadPrayer(elId,city,country,method){fetch('https://api.aladhan.com/v1/timingsByCity?city='+city+'&country='+country+'&method='+method).then(function(r){return r.json();}).then(function(d){var t=d.data.timings;var rows=[['ফজর',t.Fajr],['যোহর',t.Dhuhr],['আসর',t.Asr],['মাগরিব',t.Maghrib],['এশা',t.Isha]];document.getElementById(elId).innerHTML=rows.map(function(row){return '<li><span>'+row[0]+'</span><strong>'+bnDigits(String(row[1]).slice(0,5))+'</strong></li>';}).join('');}).catch(function(){document.getElementById(elId).innerHTML='<li>নামাজের সময় পাওয়া যায়নি।</li>';});}
+loadPrayer('prayer-dhaka','Dhaka','Bangladesh',1);
+loadPrayer('prayer-lisbon','Lisbon','Portugal',3);
+fetch('https://api.frankfurter.app/latest?from=EUR&to=BDT').then(function(r){return r.json();}).then(function(d){document.getElementById('euro-rate').textContent='💶 আজ ১ ইউরো = '+bnDigits(d.rates.BDT.toFixed(2))+' টাকা';}).catch(function(){document.getElementById('euro-rate').textContent='💶 ইউরো–টাকার রেট পাওয়া যায়নি।';});
+</script>
 </body>
 </html>
